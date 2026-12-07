@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip - Swat Valley</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1 id="site-heading">Explore Pakistan: Swat Valley</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="visit.html">Visitor Info</a>
+            <a href="plan.html">Plan Trip</a>
+        </nav>
+    </header>
+
+    <div class="content-wrapper">
+        <main>
+            <h2>Plan Your Swat Valley Trip</h2>
+
+            <!-- Pehle method="get" rakh kar test karein, baad mein method="post" kar dein -->
+            <form action="#" method="get">
+                
+                <!-- Fieldset 1: Traveller Details -->
+                <fieldset>
+                    <legend>Traveller Details</legend>
+
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required autofocus>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+                    <label for="mobile">Mobile number:</label>
+                    <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="Enter 11 digits starting with 03 (e.g., 03001234567)" placeholder="03001234567" required>
+
+                    <label for="city">Departure city:</label>
+                    <input type="text" id="city" name="city" list="city-options" placeholder="Type or select a city">
+                    <datalist id="city-options">
+                        <option value="Islamabad">
+                        <option value="Lahore">
+                        <option value="Karachi">
+                        <option value="Peshawar">
+                        <option value="Rawalpindi">
+                        <option value="Gujrat">
+                    </datalist>
+
+                    <label for="travellers">Travellers:</label>
+                    <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+                </fieldset>
+
+                <!-- Fieldset 2: Trip Preferences -->
+                <fieldset>
+                    <legend>Trip Preferences</legend>
+
+                    <label for="arrival-date">Arrival date:</label>
+                    <input type="date" id="arrival-date" name="arrival_date" min="2026-12-07" required>
+
+                    <label for="arrival-time">Arrival time:</label>
+                    <input type="time" id="arrival-time" name="arrival_time">
+
+                    <p><strong>Trip type:</strong></p>
+                    <label for="solo"><input type="radio" id="solo" name="trip_type" value="solo" checked> Solo</label>
+                    <label for="family"><input type="radio" id="family" name="trip_type" value="family"> Family</label>
+                    <label for="friends"><input type="radio" id="friends" name="trip_type" value="friends"> Friends</label>
+
+                    <label for="transport">Transport:</label>
+                    <select id="transport" name="transport">
+                        <optgroup label="By road">
+                            <option value="private_car" selected>Private Car (Swat Motorway)</option>
+                            <option value="luxury_bus">Luxury Bus / Coach</option>
+                            <option value="hiace_van">Hiace Van</option>
+                        </optgroup>
+                        <optgroup label="By air or rail">
+                            <option value="flight">Flight to Islamabad + Car</option>
+                            <option value="train">Train to Rawalpindi + Bus</option>
+                        </optgroup>
+                    </select>
+
+                    <p><strong>Activities:</strong></p>
+                    <label for="skiing"><input type="checkbox" id="skiing" name="activities" value="skiing"> Skiing &amp; Chairlift (Malam Jabba)</label>
+                    <label for="hiking"><input type="checkbox" id="hiking" name="activities" value="hiking"> Forest Hiking (Kalam)</label>
+                    <label for="history"><input type="checkbox" id="history" name="activities" value="history_walk"> Heritage Walk (Butkara Stupa)</label>
+                    <label for="food"><input type="checkbox" id="food" name="activities" value="food_tour"> Trout Fish &amp; Local Food Tour</label>
+
+                    <label for="budget">Budget per person (PKR 5,000 to 100,000):</label>
+                    <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+                    <label for="requests">Special requests:</label>
+                    <textarea id="requests" name="requests" rows="4" cols="40" maxlength="250" placeholder="Any hotel or travel notes (max 250 characters)..."></textarea>
+
+                    <label for="agree">
+                        <input type="checkbox" id="agree" name="agree" value="yes" required> I agree to be contacted
+                    </label>
+                </fieldset>
+
+                <button type="submit">Send Plan</button>
+                <button type="reset">Clear</button>
+            </form>
+
+            <p><a href="#top">Back to top</a></p>
+        </main>
+
+        <aside>
+            <h2>Booking Tips</h2>
+            <dl>
+                <dt>Advance Booking</dt>
+                <dd>Book hotels 2 weeks early in peak summer.</dd>
+
+                <dt>Helpline</dt>
+                <dd>Tourist Police: 1422</dd>
+            </dl>
+        </aside>
+    </div>
+
+    <footer>
+        <address>
+            Contact Guide: <a href="mailto:info@https://example.com">info@example.com</a><br>
+            Image Credits: Free photos and icons from Unsplash and Pixabay.<br>
+            &copy; 2026 Explore Pakistan Travel Guide. All rights reserved.
+        </address>
+    </footer>
+
+</body>
+</html>
