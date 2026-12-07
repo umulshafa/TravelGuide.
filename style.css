@@ -1,0 +1,306 @@
+/* Theme Colours (Swat Valley):
+   1. Primary (Swat Emerald Green): #1b5e20
+   2. Secondary (River Glacial Blue): #0288d1
+   3. Background (Snow Mist): #f4f9f9
+*/
+
+/* 1. Universal Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px; /* px unit */
+    line-height: 1.6;
+    background-color: #f4f9f9;
+    color: #222222;
+}
+
+/* 3. Headings */
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1b5e20;
+    margin-bottom: 0.6rem; /* rem unit */
+}
+
+h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-top: 1.2rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #1b5e20;
+    color: #ffffff;
+    padding: 1.2rem;
+    text-align: center;
+}
+
+/* 4. ID Selector */
+#site-heading {
+    color: #ffffff;
+}
+
+/* 6. Descendant Selector 1 */
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    padding: 6px 12px;
+    display: inline-block;
+}
+
+/* 7. Pseudo-class: a:hover */
+header nav a:hover {
+    background-color: #0288d1;
+    border-radius: 4px;
+}
+
+/* 10. Flexbox Page Layout */
+.content-wrapper {
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+main {
+    flex: 3; /* Takes more width than aside */
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+aside {
+    flex: 1;
+    background-color: rgb(232, 245, 233); /* rgb() colour */
+    padding: 20px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+/* 6. Descendant Selector 2 */
+aside dt {
+    font-weight: bold;
+    color: #0288d1;
+    margin-top: 10px;
+}
+
+aside dd {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+/* Lists & Details Spacing */
+main p, main ol, main ul, main details {
+    margin-bottom: 12px;
+}
+
+main ol, main ul {
+    margin-left: 25px;
+}
+
+details {
+    background-color: #f9fcfc;
+    padding: 10px;
+    border: 1px solid #d0e4e8;
+    border-radius: 5px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+    color: #1b5e20;
+}
+
+/* 5. Card Class for Attractions */
+.card {
+    padding: 1.2em; /* em unit */
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    margin: 18px 0;
+    box-shadow: 0 4px 8px rgba(2, 136, 209, 0.15); /* rgba() colour */
+    background-color: #ffffff;
+}
+
+/* 13. Images */
+img {
+    max-width: 100%; /* % unit */
+    height: auto;
+}
+
+#hero-pic {
+    border-radius: 10px;
+}
+
+figure {
+    margin-bottom: 20px;
+}
+
+figcaption {
+    font-style: italic;
+    color: #555555;
+    margin-top: 6px;
+}
+
+/* 8. Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #1b5e20;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #1b5e20;
+    color: #ffffff;
+}
+
+tbody th {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}
+
+/* 7. Pseudo-class: Striped Rows */
+tbody tr:nth-child(even) {
+    background-color: #f1f8fb;
+}
+
+tfoot td {
+    background-color: #dcedc8;
+}
+
+/* 9. Form Design */
+fieldset {
+    border: 1px solid #0288d1;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1b5e20;
+    padding: 0 8px;
+}
+
+form label {
+    display: block; /* Labels on their own line */
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 85%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* 7. Pseudo-class: input:focus */
+input:focus, textarea:focus, select:focus {
+    border-color: #0288d1;
+    outline: none;
+    background-color: #f0faff;
+}
+
+button {
+    background-color: #1b5e20;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #0288d1;
+}
+
+/* Footer */
+footer {
+    background-color: #1b5e20;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #b3e5fc;
+}
+
+/* 14. Responsive Media Query (Mobile Screens) */
+@media (max-width: 700px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    header nav a {
+        display: block;
+        margin: 6px 0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    input[type="date"],
+    input[type="time"],
+    select,
+    textarea {
+        width: 100%;
+    }
+}
+
+/* 15. Specificity Proof */
+h1 { color: red; }
+.title-class { color: blue; }
+#site-heading { color: #ffffff; }
+/* Specificity Proof: The #site-heading ID selector wins over the class (.title-class) and element (h1) selectors because an ID selector has higher specificity weight (100) than a class selector (10) or an element selector (1). */
